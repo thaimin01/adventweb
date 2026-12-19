@@ -12,6 +12,7 @@ const favorite = document.querySelector("#favorite");
 const music = document.querySelector("#music");
 const food = document.querySelector("#food");
 const gallery = document.querySelector("#gallery");
+const stage = document.querySelector(".stage");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -41,6 +42,7 @@ document.onkeydown = function (event) {
     // e. check
 if (x === website.offsetLeft && y === website.offsetTop) {
     website.classList.add("big");
+    stage.classList.add("open-" + website-drawer.id);
 } else{
         website.classList.remove("big")
 }
