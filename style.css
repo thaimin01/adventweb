@@ -17,8 +17,8 @@ body {
 }
 .magnifying-glass {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: 10px;
+    left: 10px;
     width: 100px;
     height: 100px;
     background-color: rgba(230, 180, 173, 0.35);
@@ -42,48 +42,68 @@ body {
 }
 .object1 {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     background-image: url("pcb.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+.object1.big {
+    background-size: 80px;
 }
 .object2 {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     background-image: url("designing.png");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+.object2.big {
+    background-size: 80px;
 }
 .object3 {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     background-image: url("cading.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+.object3.big {
+    background-size: 80px;
 }
 .object4 {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     background-image: url("pizza.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+.object4.big {
+    background-size: 80px;
 }
 .object5 {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     background-image: url("soldering.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+.object5.big {
+    background-size: 80px;
 }
 #website {
     top: 40px;
