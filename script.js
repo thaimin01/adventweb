@@ -42,9 +42,10 @@ document.onkeydown = function (event) {
     // e. check
 if (x === website.offsetLeft && y === website.offsetTop) {
     website.classList.add("big");
-    stage.classList.add("open-" + website-drawer.id);
+    stage.classList.add("open-" + website.id);
 } else{
         website.classList.remove("big")
+        stage.classList.remove("open-" + website.id);
 }
 if (x === favorite.offsetLeft && y === favorite.offsetTop) {
     favorite.classList.add("big");
