@@ -155,3 +155,78 @@ body {
     transform: translateY(100px);
     transition: transform 0.6s 0.4s;
 }
+#favorite-thing-drawer {
+    top: 50%;
+    left: 8px;
+    width: 320px;
+    height: 300px;
+    margin-top: -150px;
+    border: 3px solid black;
+    background-color: grey;
+    z-index: -1;
+    transform: translateY(0);
+}
+.stage.open-favorite #favorite-thing-drawer{
+     transform: translateY(-100%);
+    transition: transform 0.6s 0.4s; 
+}
+.stage.open-favorite {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
+}
+#favorite-music-drawer{
+    top: 50%;
+    right: 8px;
+    width: 320px;
+    height: 300px;
+    margin-top: -150px;
+    border: 3px solid black;
+    background-color: grey;
+    z-index: -1;
+    transform: translateY(0);
+}
+.stage.open-favorite-music #favorite-music-drawer{
+     transform: translateY(-100%);
+    transition: transform 0.6s 0.4s; 
+}
+.stage.open-favorite-music {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
+}
+#food-drawer{
+     top: 50%;
+    left: 50%;
+    width: 420px;
+    height: 300px;
+    margin: -150px 0 0 -210px;
+    border: 3px solid black;
+    background-color: grey;
+    z-index: -1;
+    transform: translateX(0);
+}
+.stage.open-food #food-drawer {
+    transform: translateX(-100%);
+    transition: transform 0.6s 0.4s;
+}
+.stage.open-food {
+    transition: transform 0.6s 0.4s;
+}
+#gallery-drawer {
+    top: 50%;
+    right: 8px;
+    width: 320px;
+    height: 300px;
+    margin-top: -150px;
+    border: 3px solid black;
+    background-color: grey;
+    z-index: -1;
+    transform: translateY(0);
+}
+.stage.open-gallery #gallery-drawer{
+     transform: translateY(-100%);
+    transition: transform 0.6s 0.4s; 
+}
+.stage.open-gallery {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
+}

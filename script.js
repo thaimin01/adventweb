@@ -49,22 +49,30 @@ if (x === website.offsetLeft && y === website.offsetTop) {
 }
 if (x === favorite.offsetLeft && y === favorite.offsetTop) {
     favorite.classList.add("big");
+    stage.classList.add("open-" + favorite.id);
 } else{
         favorite.classList.remove("big")
+        stage.classList.remove("open-" + favorite.id);
 }
 if (x === music.offsetLeft && y === music.offsetTop) {
     music.classList.add("big");
+    stage.classList.add("open-" + favorite-music);
 } else{
         music.classList.remove("big")
+        stage.classList.remove("open-" + favorite-music);
 }
 if (x === food.offsetLeft && y === food.offsetTop) {
     food.classList.add("big");
+    stage.classList.add("open-" + food.id);
 } else{
         food.classList.remove("big")
+        stage.classList.remove("open-" + food.id);
 }
 if (x === gallery.offsetLeft && y === gallery.offsetTop) {
     gallery.classList.add("big");
+    stage.classList.add("open-" + gallery.id);
 } else{
         gallery.classList.remove("big")
+        stage.classList.remove("open-" + gallery.id);
 }
 };
