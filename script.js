@@ -8,6 +8,10 @@
 // 1. grab the glass from the page
 const glass = document.querySelector(".magnifying-glass");
 const website = document.querySelector("#website");
+const favorite = document.querySelector("#favorite");
+const music = document.querySelector("#music");
+const food = document.querySelector("#food");
+const gallery = document.querySelector("#gallery");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -31,11 +35,33 @@ document.onkeydown = function (event) {
     if (y > 300) y = 300;
 
     // d. move: put the glass at the new position
-    glass.style.left = x + 10 + "px";
-    glass.style.top = y + 10 + "px";
+    glass.style.left = x - 10 + "px";
+    glass.style.top = y - 10 + "px";
     console.log(x, y)
     // e. check
 if (x === website.offsetLeft && y === website.offsetTop) {
     website.classList.add("big");
-};
+} else{
+        website.classList.remove("big")
+}
+if (x === favorite.offsetLeft && y === favorite.offsetTop) {
+    favorite.classList.add("big");
+} else{
+        favorite.classList.remove("big")
+}
+if (x === music.offsetLeft && y === music.offsetTop) {
+    music.classList.add("big");
+} else{
+        music.classList.remove("big")
+}
+if (x === food.offsetLeft && y === food.offsetTop) {
+    food.classList.add("big");
+} else{
+        food.classList.remove("big")
+}
+if (x === gallery.offsetLeft && y === gallery.offsetTop) {
+    gallery.classList.add("big");
+} else{
+        gallery.classList.remove("big")
+}
 };

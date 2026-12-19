@@ -42,8 +42,8 @@ body {
 }
 .object1 {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     background-image: url("pcb.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
@@ -55,8 +55,8 @@ body {
 }
 .object2 {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     background-image: url("designing.png");
     background-size: 25px;
     background-repeat: no-repeat;
@@ -68,8 +68,8 @@ body {
 }
 .object3 {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     background-image: url("cading.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
@@ -81,8 +81,8 @@ body {
 }
 .object4 {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     background-image: url("pizza.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
@@ -94,8 +94,8 @@ body {
 }
 .object5 {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     background-image: url("soldering.jpg");
     background-size: 25px;
     background-repeat: no-repeat;
