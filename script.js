@@ -56,10 +56,10 @@ if (x === favorite.offsetLeft && y === favorite.offsetTop) {
 }
 if (x === music.offsetLeft && y === music.offsetTop) {
     music.classList.add("big");
-    stage.classList.add("open-" + favorite-music);
+    stage.classList.add("open-" + music.id);
 } else{
         music.classList.remove("big")
-        stage.classList.remove("open-" + favorite-music);
+        stage.classList.remove("open-" + music.id);
 }
 if (x === food.offsetLeft && y === food.offsetTop) {
     food.classList.add("big");

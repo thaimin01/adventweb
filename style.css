@@ -174,7 +174,7 @@ body {
     transform: translateY(100px);
     transition: transform 0.6s 0.4s;
 }
-#favorite-music-drawer{
+#favorite-music-drawer {
     top: 50%;
     right: 8px;
     width: 320px;
@@ -183,14 +183,14 @@ body {
     border: 3px solid black;
     background-color: grey;
     z-index: -1;
-    transform: translateY(0);
+    transform: translateX(0);
 }
-.stage.open-favorite-music #favorite-music-drawer{
-     transform: translateY(-100%);
-    transition: transform 0.6s 0.4s; 
+
+.stage.open-music #favorite-music-drawer {
+    transform: translateX(100%);
+    transition: transform 0.6s 0.4s;
 }
-.stage.open-favorite-music {
-    transform: translateY(100px);
+.stage.open-music {
     transition: transform 0.6s 0.4s;
 }
 #food-drawer{
